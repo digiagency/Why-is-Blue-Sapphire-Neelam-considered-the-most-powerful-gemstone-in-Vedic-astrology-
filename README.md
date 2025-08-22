@@ -1,0 +1,1 @@
+# Why-is-Blue-Sapphire-Neelam-considered-the-most-powerful-gemstone-in-Vedic-astrology-
